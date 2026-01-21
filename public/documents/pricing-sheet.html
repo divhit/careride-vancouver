@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareRide Vancouver - Pricing Sheet</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.75in;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.5;
+      color: #1f2937;
+      max-width: 8.5in;
+      margin: 0 auto;
+      padding: 0.5in;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 3px solid #0d9488;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #0d9488;
+    }
+    .tagline {
+      color: #6b7280;
+      margin-top: 0.25rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #111827;
+    }
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+    }
+    .pricing-table th,
+    .pricing-table td {
+      padding: 0.75rem;
+      text-align: left;
+      border: 1px solid #e5e7eb;
+    }
+    .pricing-table th {
+      background-color: #0d9488;
+      color: white;
+      font-weight: 600;
+    }
+    .pricing-table tr:nth-child(even) {
+      background-color: #f9fafb;
+    }
+    .price {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #0d9488;
+    }
+    .section {
+      margin-bottom: 1.5rem;
+    }
+    .section h2 {
+      font-size: 1.1rem;
+      color: #0d9488;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 0.25rem;
+    }
+    .section ul {
+      margin-left: 1.5rem;
+    }
+    .section li {
+      margin-bottom: 0.25rem;
+    }
+    .highlight-box {
+      background-color: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .highlight-box h3 {
+      color: #0d9488;
+      margin-bottom: 0.5rem;
+    }
+    .contact-box {
+      background-color: #0d9488;
+      color: white;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 2rem;
+    }
+    .contact-box .phone {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .packages {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .package-card {
+      flex: 1;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .package-card.featured {
+      border-color: #0d9488;
+      background-color: #f0fdfa;
+    }
+    .package-card h4 {
+      color: #0d9488;
+      margin-bottom: 0.5rem;
+    }
+    .discount {
+      display: inline-block;
+      background-color: #10b981;
+      color: white;
+      padding: 0.125rem 0.5rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: bold;
+    }
+    @media print {
+      body {
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">CareRide Vancouver</div>
+    <div class="tagline">Compassionate Cancer Patient Transportation</div>
+  </div>
+
+  <h1>Transportation Pricing</h1>
+
+  <div class="highlight-box" style="background-color: #fef3c7; border-color: #fcd34d; margin-bottom: 1.5rem;">
+    <h3 style="color: #d97706;">🎉 New Patient Special - 20% OFF</h3>
+    <p>Use code <strong>WELCOME20</strong> on your first booking. Limited time offer!</p>
+  </div>
+
+  <div class="section">
+    <h2>Single Trip Pricing (Round Trip)</h2>
+    <table class="pricing-table">
+      <thead>
+        <tr>
+          <th>Zone</th>
+          <th>Coverage Area</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Zone 1</strong> (0-15km)</td>
+          <td>Vancouver, Burnaby, New Westminster</td>
+          <td class="price">$195</td>
+        </tr>
+        <tr>
+          <td><strong>Zone 2</strong> (15-30km)</td>
+          <td>Richmond, North Vancouver, Coquitlam</td>
+          <td class="price">$265</td>
+        </tr>
+        <tr>
+          <td><strong>Zone 3</strong> (30-50km)</td>
+          <td>Surrey, Langley, Delta, White Rock</td>
+          <td class="price">$345</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="highlight-box">
+    <h3>Every Trip Includes:</h3>
+    <ul>
+      <li>Door-to-door pickup and return</li>
+      <li>Driver waits during your treatment (up to 4 hours)</li>
+      <li>Assistance to and from the vehicle</li>
+      <li>Confirmation call the day before</li>
+      <li>Compassionate, trained drivers</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Package Discounts</h2>
+    <div class="packages">
+      <div class="package-card">
+        <h4>Weekly Package</h4>
+        <p>5 Trips</p>
+        <span class="discount">10% OFF</span>
+        <p style="margin-top: 0.5rem; font-size: 0.875rem; color: #6b7280;">
+          Zone 1: $878 | Zone 2: $1,193 | Zone 3: $1,553
+        </p>
+      </div>
+      <div class="package-card featured">
+        <h4>Monthly Package</h4>
+        <p>20 Trips</p>
+        <span class="discount">15% OFF</span>
+        <p style="margin-top: 0.5rem; font-size: 0.875rem; color: #6b7280;">
+          Zone 1: $3,315 | Zone 2: $4,505 | Zone 3: $5,865
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Additional Information</h2>
+    <ul>
+      <li><strong>Extended Wait Time:</strong> $25/hour beyond 4 hours</li>
+      <li><strong>Wheelchair Accessible:</strong> Available upon request (no extra charge)</li>
+      <li><strong>Service Hours:</strong> Mon-Fri 6am-8pm, Sat-Sun 7am-6pm</li>
+      <li><strong>Booking:</strong> 48 hours notice recommended</li>
+      <li><strong>Cancellation:</strong> Free up to 24 hours before appointment</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Treatment Centers We Serve</h2>
+    <ul>
+      <li>BC Cancer - Vancouver Centre</li>
+      <li>BC Cancer - Surrey</li>
+      <li>BC Cancer - Abbotsford</li>
+      <li>Vancouver General Hospital</li>
+      <li>St. Paul's Hospital</li>
+      <li>Royal Columbian Hospital</li>
+      <li>Surrey Memorial Hospital</li>
+      <li>And other medical facilities throughout the region</li>
+    </ul>
+  </div>
+
+  <div class="contact-box">
+    <p>Book Your Ride Today</p>
+    <p class="phone">604-555-CARE</p>
+    <p>info@careridevancouver.ca | www.careridevancouver.ca</p>
+  </div>
+</body>
+</html>

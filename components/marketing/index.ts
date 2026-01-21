@@ -1,0 +1,8 @@
+export { Header } from './header'
+export { Footer } from './footer'
+export { Hero } from './hero'
+export { Features } from './features'
+export { PricingPreview } from './pricing-preview'
+export { Testimonials } from './testimonials'
+export { CTA } from './cta'
+export { ContactForm } from './contact-form'
